@@ -1,1 +1,1 @@
-## [装備品](https://github.com/hiroki-kitahara/GL/wiki/%E8%A3%85%E5%82%99%E5%93%81)
+## [[装備品|装備品]]
